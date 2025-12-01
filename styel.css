@@ -1,0 +1,73 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: "Martian Mono", monospace;
+    background: #ffffff;
+    color: #062630;
+}
+
+/* MAIN BOX */
+.main-box1 {
+    width: 100%;
+    min-height: 100vh;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 70px;
+}
+
+/* HEADER LOGO */
+header img {
+    width: 140px;
+}
+
+/* HERO TITLE */
+.hero-title h1 {
+    font-weight: 700;
+    font-size: 62px;
+    line-height: 120%;
+    letter-spacing: -2px;
+    background: linear-gradient(107deg, #ff9a60 -11.37%, #062630 61.84%);
+    -webkit-text-fill-color: transparent;
+}
+
+/* BUTTON */
+.start-btn {
+    margin-top: 30px;
+}
+
+.start-btn button {
+    padding: 16px 28px;
+    background: #062630;
+    color: #fff;
+    border: none;
+    border-radius: 12px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+.start-btn button:hover {
+    background: #0a3746;
+    transform: translateY(-3px);
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .hero-title h1 {
+        font-size: 40px;
+    }
+
+    header img {
+        width: 110px;
+    }
+
+    .main-box1 {
+        padding: 25px;
+    }
+}
